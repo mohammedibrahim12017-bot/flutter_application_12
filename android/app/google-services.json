@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "3445527973",
+    "project_id": "canteenapp-b5c60",
+    "storage_bucket": "canteenapp-b5c60.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3445527973:android:cd25ee6ab9bec38687c44c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTQ7_ZivLf4uLhuVhcuD9WwKRJTTKYvFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
